@@ -14,7 +14,7 @@ resources:
 images:
 - name: us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/frontend
   newName: 203535410469.dkr.ecr.ap-southeast-1.amazonaws.com/nt548/frontend
-  newTag: 87ec3061ccf8cbe899f91e410bcc5855b13caecc
+  newTag: 0cf2993a511d766ef40d4f8deacc61229849e531
 - name: us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/recommendationservice
   newName: 203535410469.dkr.ecr.ap-southeast-1.amazonaws.com/nt548/recommendationservice
-  newTag: 87ec3061ccf8cbe899f91e410bcc5855b13caecc
+  newTag: 0cf2993a511d766ef40d4f8deacc61229849e531
